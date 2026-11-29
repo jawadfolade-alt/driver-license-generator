@@ -8,7 +8,7 @@ document.getElementById('generateBtn').addEventListener('click', () => {
         headers: {
             'Content-Type': 'application/json'
         },
-        body: JSON.stringify({ state, firstName, lastName })
+        body: JSON.stringify({ NY, Jawad, Zazai })
     })
     .then(response => response.json())
     .then(data => {
